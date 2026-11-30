@@ -29,3 +29,25 @@ MiniBuscadorHash/
 │   ├── TablaHash.java     # Implementación de Tabla Hash modular y Exploración Lineal
 │   └── Main.java          # Menú interactivo, Búsqueda Secuencial, Binaria y Duelo de Velocidad
 └── README.md              # Documentación e instrucciones de ejecución
+---
+
+## ⚙️ Bloques Implementados (`// TODO`)
+
+* **`TablaHash.java`:**
+  * `funcionHash(int codigo)`: Cálculo de índice modular mediante `Math.abs(codigo) % TAM`.
+  * `insertar(Producto p)`: Resolución de colisiones mediante Exploración Lineal circular `(indice + 1) % TAM` y conteo de colisiones (`totalColisiones`).
+  * `buscar(int codigo)`: Búsqueda lineal controlada por `tabla[indice] != null && intentos < TAM` para evitar ciclos infinitos.
+* **`Main.java`:**
+  * `busquedaSecuencial(Producto[] arr, int codigo)`: Recorrido lineal de inicio a fin sobre el arreglo.
+  * `busquedaBinaria(Producto[] arr, int codigo)`: Búsqueda por mitades (`inicio`, `fin`, `medio`) aprovechando que los códigos generados son estrictamente crecientes.
+  * **Duelo de Velocidad (Opción 3):** Medición exacta en nanosegundos con `System.nanoTime()` para los tres métodos.
+
+---
+
+## 🚀 Instrucciones de Compilación y Ejecución
+
+### Opción 1: Desde Terminal / Consola (CMD, PowerShell o Bash)
+
+1. Clona o descarga este repositorio y entra a la carpeta `src`:
+   ```bash
+   cd MiniBuscadorHash/src
